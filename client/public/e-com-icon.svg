@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">E-COM</title>
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#424735"/>
+      <stop offset="1" stop-color="#30332b"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="20" fill="url(#mark)"/>
+  <path d="M49 30H19c.9-7.1 5.8-11.6 12.8-11.6 8.4 0 14.4 6.2 14.4 14.9 0 8.4-5.7 14.1-13.9 14.1-5.2 0-9.3-2.3-11.7-6.5" fill="none" stroke="#d3ed72" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.2"/>
+  <path d="m53 7 1.7 4.1 4.3 1.7-4.3 1.7L53 19l-1.7-4.5-4.3-1.7 4.3-1.7z" fill="#d3ed72"/>
+</svg>
